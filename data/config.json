@@ -1,0 +1,7 @@
+{
+    "use_proxy": true,
+    "max_threads": 1,
+    "verbose": true,
+    "server_mode_only": false,
+    "headless": false
+}

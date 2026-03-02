@@ -1,0 +1,570 @@
+{
+    "liza.morar56790@gmail.com": [
+        {
+            "name": "sp_m",
+            "value": "uk",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772530389.388,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_usid",
+            "value": "525c600c-fa53-4ebb-a01e-89f6d3faaa8b",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772445790.244,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_t",
+            "value": "1a3af131-e0aa-44d8-9978-6ee11c9092b0",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1803979990.746,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_new",
+            "value": "1",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772530390.746,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_landing",
+            "value": "https%3A%2F%2Fwww.spotify.com%2Fuk%2Flogin%2F",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772530390.746,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-CI-STATE",
+            "value": "AQCnboyaBPkVZhPD-A8JS0chXX0thM1VAZnrX5UvFNAcGJWDhbEtHSicOg-edFmiU26KIDF68pcOpoX5fe_qbAuWtQgPUtUNhyGDyfkY9LM4N_MuNNAkGdqN5cVQjJXj9VVHe2YVykdY97oeUXkT-_jUqylnGfOqa9kgvsZjMqTltUYpv-c",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "__Host-device_id",
+            "value": "AQA2AT-UZGqNuTVxUhZgt29hV6PDPbGzf9wrj5sEDxtMbdVq8tCB2j0FEHedcQFDymI8dgcbqNL8Be2Ib0CzpTuLgmkFr2etvf0",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1807004000.377,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_tr",
+            "value": "false",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_dc",
+            "value": "AQCqvJcC-h5rvEXGgJv4l5gC836Oez5CS372DP_bIjIEFYI_u1fqPkq7COVWzV6STuSdknaJhc3FWsSYFdhCXCzX-iSG8vMMEGnBQxdlNhIoQs89Nwra4Ur6Z5Ocg5LuzTqe2DPxvy7D2_o1JqLy8hMbSctvVsGTtsZ_a9tviCNVj7QmrW6OhBAxKe7lnEHl2h6QQ1N_QtrK-e0R_g",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1803980006.203,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_sso_csrf_token",
+            "value": "013acda7194db3ade876e4d52d34e522b5d19b38eb31373732343434303037313031",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_key",
+            "value": "bce00673-0569-47e9-ad8c-2f9dea584806",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1803980006.206,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-sp_csrf_sid",
+            "value": "0379e257103529a5327e07599b3b1dbb79d558544432b0b8ca2aa6c589a3a0b1",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1772447606.207,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_gaid",
+            "value": "0088fcc20e1f998b9138e6f37c9a37c442ed9f223cf45604040074",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1777628005.871,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_GRECAPTCHA",
+            "value": "09AKhCRwiJSZRZx9ljCOSMUpu_sI__SW4JbB75SZGxe_Z7ZCiL3yXAxyPMTaMr3L0pIETu8UdKH3V5TCuKBL78LIE",
+            "domain": "www.google.com",
+            "path": "/recaptcha",
+            "expires": 1787996005.554,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        }
+    ],
+    "leon7153@outlook.com": [
+        {
+            "name": "sp_m",
+            "value": "uk",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772574825.919,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_usid",
+            "value": "ece329ed-1a14-4149-b403-8a0dda23cefb",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772490226.667,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_t",
+            "value": "31a79811-a683-49cd-848b-a58a6c44caa7",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804024427.055,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_new",
+            "value": "1",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772574827.055,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_landing",
+            "value": "https%3A%2F%2Fwww.spotify.com%2Fuk%2Flogin%2F",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772574827.055,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-CI-STATE",
+            "value": "AQDHdiKbX7EXTpldaoC4GgRd9-h4SifKKUSw8IhCQ09VVJ_4BtuldxU0JuVAnjK2TpZRMMWK7vY4OEPJHcFq8hABs1wrSrgsclMk2Mr8OP_dO8r_sTtcaKHD95SnGE5CZ5OT8s_OSt9j9-VxDbzKAEePw7m5LQayeO_CvtMvmxAyHpVC9H4",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "__Host-device_id",
+            "value": "AQDIberdZ3BV2ey9cXA18GbY10lN28RlvEZx-60dLKXDpTrOoGbOsd5wDxgCAd2ZrdKGEpQYptuFAYunSn7N5T4a9667xoDRrpc",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1807048436.305,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_tr",
+            "value": "false",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_dc",
+            "value": "AQAabSYSqOl06xl2VXmDG0e4sC9oIz4XGEL1llJpCKXIdAEFVVjzxN9Kgl73tAcgdAKv8VjE6DZGFZm_SgO7v8NE0e1gLFJlkl6rj3eMRn7PaQ2dgVnZHq_u_eyBa2Nba9cCIyLrnBan11NMBZSi4sTSKapxOVvYNEAXY9ABpZR9tnq32sn7LxuXlKUEY6Y-MUH8wQ3fGIzt4cnr-T4",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804024444.522,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_sso_csrf_token",
+            "value": "013acda719f2a0cd01f6b0d90d807cdf0e2e352bc431373732343838343436323434",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_key",
+            "value": "b72ea522-2fd5-4bb2-b1a7-a74ae2037a33",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804024444.522,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-sp_csrf_sid",
+            "value": "0f441a44d8d0c1bab8e9aa11cf3654c61b692b742e3776251c9773d642545d33",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1772492044.522,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_gaid",
+            "value": "0088fc0007f72e35516a0df4d9dfce6bb74350a164e3454f048a63",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1777672444.067,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_GRECAPTCHA",
+            "value": "09AKhCRwgNKVSIyLp9bL9uNWtnEClfHwgiIUTzaMdne5V_JU-JVOuRLUPLJwgjO-iz_256p7FkfsEISJBLoDphmhI",
+            "domain": "www.google.com",
+            "path": "/recaptcha",
+            "expires": 1788040444.049,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        }
+    ],
+    "una37.pouros65579@gmail.com": [
+        {
+            "name": "sp_m",
+            "value": "uk",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772572348.996,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_usid",
+            "value": "b40c4ccc-5152-4a8b-8168-8e55517d9cc8",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772487749.948,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_t",
+            "value": "32e92c1f-236c-4e0b-9dfa-ce68b3e592fa",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804021950.493,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_new",
+            "value": "1",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772572350.493,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_landing",
+            "value": "https%3A%2F%2Fwww.spotify.com%2Fuk%2Flogin%2F",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772572350.493,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-CI-STATE",
+            "value": "AQBuDLjJh-kPpPy4ucbIF0TSH7Bpp5JZA_KGV4adhj1L7oKA4lQE1PSq4EKwnCtsFTPu_D_i462b2ANDqoEgKmKxiSlICingWIARTTypcPTyZIDyz2awLQBSOfgrHblvexqIHAkv_r-dnr3tbx2yKCwztEIn50oMpm6ynq3z-aMbez8FhYo",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "__Host-device_id",
+            "value": "AQCXFFdlNgTqJvHENj0hXRVOdKZLuglFbCEWz-rrhm-LUp5OlCc3FwTrt8tk3TEAYblNCffKURIHvTXi71RMHP0euoEWPD2l2ek",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1807045962.306,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_tr",
+            "value": "false",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_dc",
+            "value": "AQAp-oBBQQeKy4SwKWqXNsQNUh5Z3ml8TdeOm0zMR4W7O_NaOmJHrzF1PBSickYAksGTVmuuu-ScF6Aq8dfnRTq-tDPZnUzOmfqW1y7ar8VoPgQWRValPdpoqfozSrdHYZbVArLVKsTAUJuUPMo7L4HhcZMWS5AvJwpz1NkDRolK87UunP5qLAcGAAkhAkVS1UZWEw1PocGBzAzFLw",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804021971.22,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_sso_csrf_token",
+            "value": "013acda719246fc58d89dc1d1ab29d787931f83bdf31373732343835393733303033",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_key",
+            "value": "843ec324-45e0-4ea1-af19-1bcdca175413",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804021971.22,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-sp_csrf_sid",
+            "value": "af367217e55cf422b1854094fdc8832fd5b9b262bac7115a7b89f597ef9b8b81",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1772489571.22,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_gaid",
+            "value": "0088fc586ef3e3703e5804f10092d17176a1fed3478bab765886a4",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1777669971.585,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_GRECAPTCHA",
+            "value": "09AKhCRwiXaEVIWZ1TKfS7vTrNqRMkMYC7AFXQDvgu-iMeeMSEgOC4PSZ-kNXgd-IqXiVkw_PUu4X8oZwm9eC6Iy4",
+            "domain": "www.google.com",
+            "path": "/recaptcha",
+            "expires": 1788037970.623,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        }
+    ],
+    "roman.towne65604@gmail.com": [
+        {
+            "name": "sp_m",
+            "value": "uk",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772573131.218,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_usid",
+            "value": "42c82e72-db86-4f94-88bc-f656cd5d39aa",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772488531.984,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_t",
+            "value": "889f5fa9-8eb6-4b7c-b936-ab056f5f6dd2",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804022732.427,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_new",
+            "value": "1",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772573132.427,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_landing",
+            "value": "https%3A%2F%2Fwww.spotify.com%2Fuk%2Flogin%2F",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1772573132.427,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-CI-STATE",
+            "value": "AQBGIT-AAwhEFxlP5mM9BweAQzW4optJtEw3v9R1NCfveO9TkTaNypsLKQWbK-zpuXt5gLg2VZt6k2LABUhPrkmFNTHY_-8cpPz5ZsAZMbCfvu3d_lADFaSP9CFFSHsXTpFbRI1Kh02seR53wmnWo0EUfjl7X2OGpxsJs4IgVbNzXPpK8Xo",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "__Host-device_id",
+            "value": "AQCTo2MEhIVV2Z9pcsCz4QJpsd2JfMTL9NiCMvlYcPuOTpsmMJOyu4GISiy3sbTvovfbqh4yZdSYo7YAEPU81Hd_lUFe8JRxEgA",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1807046743.026,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_tr",
+            "value": "false",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_dc",
+            "value": "AQA9uDapZxT-Z3NL2LkfK0QltaCNPJW3C_xK5rF-wLZZBt6URJOr_KGsGQ194QsqhK4hy-9-iEtqIIsYmH5D3Hpx05ukFMq0JupJk6muBAVJaBKASOL80-RTRGGumBJsdB6fNrn-_pJvmVTsdc856SUxA9N-leDoWOoJ35CG0n5qmcSxPgIBGsN6u5ccsdM6YrtvnKEO-M0lNQ51nw",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804022750.137,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "sp_sso_csrf_token",
+            "value": "013acda719bfa84c6628044b0cb4ed689a276b539431373732343836373531383833",
+            "domain": ".accounts.spotify.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_key",
+            "value": "192f73a6-dfce-4604-b642-2629d0a4abed",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1804022750.139,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "__Host-sp_csrf_sid",
+            "value": "beb85fb7012f3f50b35b99304243f5e56e8c084ca278899617e64c2d352f432f",
+            "domain": "accounts.spotify.com",
+            "path": "/",
+            "expires": 1772490350.139,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sp_gaid",
+            "value": "0088fcdadeb5b27583aed833d4720992d63c42f72a7a7e12d9794d",
+            "domain": ".spotify.com",
+            "path": "/",
+            "expires": 1777670750.78,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_GRECAPTCHA",
+            "value": "09AKhCRwjkyJ2sC6s5VE_9eDN_KmvJw8kHW6TIzt3I0UXJzhmuyoCwK9yQurS9sAuWONrk3FErMiBLz3uxeXiQ5l4",
+            "domain": "www.google.com",
+            "path": "/recaptcha",
+            "expires": 1788038749.575,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        }
+    ]
+}
